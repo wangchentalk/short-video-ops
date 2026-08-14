@@ -74,7 +74,16 @@
 
 ## 第 3 步：安装说明
 
-通过 Git 克隆到本地 skills 目录：
+方式一：链接一键安装（推荐）
+把下面这句话直接发给你的 Agent 软件即可，无需任何手动操作（点击代码块右上角的复制按钮可一键复制链接）：
+
+```
+安装这个Skill 技能 https://github.com/wangchentalk/short-video-ops
+```
+
+给到你的 Agent 软件（如 Workbuddy、豆包、TraeWork、千问办公等），直接等待 agent 软件自动安装即可。
+
+方式二：通过 Git 克隆到本地 skills 目录
 
 ```bash
 # 进入你的 skills 根目录后执行

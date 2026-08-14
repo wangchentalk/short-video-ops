@@ -83,16 +83,8 @@
 
 给到你的 Agent 软件（如 Workbuddy、豆包、TraeWork、千问办公等），直接等待 agent 软件自动安装即可。
 
-方式二：通过 Git 克隆到本地 skills 目录
-
-```bash
-# 进入你的 skills 根目录后执行
-git clone https://github.com/wangchentalk/short-video-ops.git short-video-ops
-```
-
-克隆完成后，目录结构应为 `skills/short-video-ops/`，其中包含 `SKILL.md` 与 `references/`、`assets/` 子目录。无需额外构建步骤，开箱即用。
-
-如需更新到最新版本，在仓库目录内执行 `git pull` 即可。
+方式二：压缩包上传安装
+在仓库的 Releases 页面下载 `short-video-ops.zip` 压缩包。找到你 Agent 软件中的「技能市场」或添加技能入口，在对应位置直接导入本地的压缩包文件即可完成安装。此方式适用于任何支持本地压缩包导入的 Agent 软件。
 
 ---
 
